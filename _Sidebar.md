@@ -5,3 +5,5 @@
 - [评测与发布](Validation)
 - [工作看板](Workboard)
 - [Wiki 维护](Maintenance)
+- [网站与网页总索引](Websites)
+- [公开仓库网页入口](Web-Repositories)

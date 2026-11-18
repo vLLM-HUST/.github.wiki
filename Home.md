@@ -10,6 +10,7 @@ vLLM-HUST 维护面向国产算力、兼容上游 vLLM 的推理运行时、Asce
 | 复现实验、验证 MOD、补证或发布性能数据 | [评测与发布](Validation) |
 | 接手工作、跟踪复测和跨仓依赖 | [工作看板](Workboard) |
 | 更新 Wiki、核对资料和发布 | [Wiki 维护](Maintenance) |
+| 查组织网站、项目页面、文档与旧地址 | [网站与网页总索引](Websites) |
 
 ## 第一次接手工作
 

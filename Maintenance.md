@@ -17,7 +17,11 @@ API 分页以响应的 `Link` 为准。更新目录时逐项核对新增和缺�
 组织 Wiki 由公开的 `vLLM-HUST/.github` 仓库承载。日常维护可直接编辑 Wiki，也可将变更提交到独立的 `https://github.com/vLLM-HUST/.github.wiki.git` 仓库。批量调整时，先更新文档仓库中的 Markdown 源稿，再同步到 Wiki。
 
 1. 获取现有 Wiki 页面，核对并保留维护者近期更新。
-2. 同步这七篇正文和 `_Sidebar.md`。正文和侧栏使用省略 `.md` 的页面链接。
+2. 同步当前 Wiki 正文和 `_Sidebar.md`。正文和侧栏使用省略 `.md` 的页面链接。
 3. 推送到 Wiki 的默认分支，用未登录的浏览器检查首页、侧栏和更新页面。
 
 [Markdown 源稿](https://github.com/vLLM-HUST/vllm-hust-docs/tree/main/wiki) · [GitHub Wiki 文档](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
+
+## 网站目录更新
+
+新增或调整网站入口时同步[网站与网页总索引](Websites)、[公开仓库网页入口](Web-Repositories)和机器清单。公开版本按当前可见性筛选；私有仓库资料只进入内部清单。Pages 标志、Wiki 功能标志、登记主页、真实浏览器跳转和运行状态分别核对，不能彼此替代。
